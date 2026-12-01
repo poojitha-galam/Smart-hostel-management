@@ -26,7 +26,6 @@ Developed with **Node.js**, **Express**, and **MongoDB**, it provides an easy in
 
 2.Install dependencies
   npm install
-  
 3.Configure environment variables
   Create a .env file and add:
   MONGO_URI=your_mongodb_connection_string
